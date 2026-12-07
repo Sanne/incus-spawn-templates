@@ -41,6 +41,9 @@ packages:
   # Test suite: GitPreparationTest serves git:// fetches with `git daemon`,
   # which Fedora ships separately from git.
   - git-daemon
+  # Test suite: TarStreamTest and DirectoryPushTest read the archive a directory
+  # push sends back with the host's `tar`, which the base image does not install.
+  - tar
 repos:
   - url: https://github.com/Sanne/incus-spawn/
     path: ~/incus-spawn
